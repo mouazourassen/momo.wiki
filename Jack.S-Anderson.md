@@ -1,8 +1,8 @@
-# ##** Personalization**
+ Personalization
 Jack. S. Anderson is  a Senior  student in ECU. He offered to do Math  tutoring for some new students in    4  sessions  a week . His biggest challenge is  time management
 
 
-Job-related
+ Job-related
 Jack is a Math tutor .He s trying to help new students learn  how to develop mathematic skills to become  great mathematicians.  
 
 Education
