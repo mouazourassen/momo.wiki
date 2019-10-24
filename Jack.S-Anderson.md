@@ -5,7 +5,7 @@ Jack. S. Anderson is  a Senior  student in ECU. He offered to do Math  tutoring 
  ## Job-related
 Jack is a Math tutor .He s trying to help new students learn  how to develop mathematic skills to become  great mathematicians.  
 
-Education
+## Education
 Jack  is a Senior student in ECU majoring in Mathematics. His area of interest is  researches  to develop theories  of infinite-dimensional  
 
 Relevance
